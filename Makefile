@@ -18,7 +18,7 @@ FLAGS = -Wall -Wextra -Werror -g3
 RM = rm -f
 
 SOURCES = check_arguments.c swap.c push.c rev_rot.c\
-			rot.c prout.c utils.c lst.c init.c \
+			rot.c algorithm.c utils.c lst.c init.c \
 			sort.c cost.c move.c main.c split.c strjoin.c
 
 SOURCES_BONUS = checker_bonus.c get_next_line.c get_next_line_utils.c \
